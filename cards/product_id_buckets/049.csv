@@ -1,226 +1,225 @@
 productId,setName,productName,rarity,cardNumber,subTypeName,marketPrice,midPrice,lowPrice,highPrice
-42545,Base Set 2,Starmie,Common,094/130,Normal,0.95,0.67,0.2,15.53
+42545,Base Set 2,Starmie,Common,094/130,Normal,0.91,0.64,0.3,15.53
 83505,Black and White,Alomomola (38),Uncommon,38/114,Normal,0.32,0.32,0.15,19.56
-83505,Black and White,Alomomola (38),Uncommon,38/114,Reverse Holofoil,0.8,0.75,0.25,19.56
+83505,Black and White,Alomomola (38),Uncommon,38/114,Reverse Holofoil,0.8,0.8,0.25,19.56
 83761,Mysterious Treasures,Bebe's Search,Uncommon,109/123,Normal,0.37,0.4,0.14,19.56
 83761,Mysterious Treasures,Bebe's Search,Uncommon,109/123,Reverse Holofoil,7.99,5.88,2.03,121.23
-84017,DP Trainer Kit: Manaphy & Lucario,Buizel,Common,1/12,Normal,0.26,0.27,0.08,19.56
-84273,Neo Genesis,Chikorita (54),Common,054/111,1st Edition,5.55,5.26,1.99,31.55
-84273,Neo Genesis,Chikorita (54),Common,054/111,Unlimited,1.47,1.15,0.45,98.13
-84529,Expedition,Cubone,Common,103/165,Normal,74.17,65.29,58.99,209.98
+84017,DP Trainer Kit: Manaphy & Lucario,Buizel,Common,1/12,Normal,0.25,0.29,0.08,19.56
+84273,Neo Genesis,Chikorita (54),Common,054/111,1st Edition,5.55,5.28,1.99,31.55
+84273,Neo Genesis,Chikorita (54),Common,054/111,Unlimited,1.44,1.14,0.45,98.13
+84529,Expedition,Cubone,Common,103/165,Normal,74.17,60.32,58.99,209.98
 84529,Expedition,Cubone,Common,103/165,Reverse Holofoil,356.65,4157.95,3327.9,4988.0
 84785,Skyridge,Dewgong (H6),Holo Rare,H06/H32,Holofoil,449.99,498.33,453.33,543.33
-85041,Plasma Blast,Dusknoir (104 Secret Rare),Secret Rare,104/101,Holofoil,200.0,270.25,146.01,2011.99
-85297,Gym Challenge,Erika's Ivysaur,Uncommon,041/132,1st Edition,33.52,32.7,18.09,269.53
-85297,Gym Challenge,Erika's Ivysaur,Uncommon,041/132,Unlimited,18.56,18.13,7.2,103.84
-85553,Call of Legends,Forretress,Holo Rare,5/95,Holofoil,8.61,15.0,3.98,51.95
-85553,Call of Legends,Forretress,Holo Rare,5/95,Reverse Holofoil,3.95,6.99,5.51,49.99
+85041,Plasma Blast,Dusknoir (104 Secret Rare),Secret Rare,104/101,Holofoil,200.0,749.48,149.99,2011.99
+85297,Gym Challenge,Erika's Ivysaur,Uncommon,041/132,1st Edition,33.52,32.54,18.09,269.53
+85297,Gym Challenge,Erika's Ivysaur,Uncommon,041/132,Unlimited,18.32,18.0,7.2,103.84
+85553,Call of Legends,Forretress,Holo Rare,5/95,Holofoil,8.61,15.05,3.98,51.95
+85553,Call of Legends,Forretress,Holo Rare,5/95,Reverse Holofoil,3.95,6.95,3.96,49.99
 85809,Supreme Victors,Goldeen,Common,107,Normal,0.38,0.38,0.18,19.56
-85809,Supreme Victors,Goldeen,Common,107,Reverse Holofoil,4.74,8.74,4.26,42.21
-86065,HeartGold SoulSilver,Heracross,Uncommon,43/123,Normal,7.28,6.94,4.37,50.09
-86065,HeartGold SoulSilver,Heracross,Uncommon,43/123,Reverse Holofoil,28.16,26.39,15.48,398.34
+85809,Supreme Victors,Goldeen,Common,107,Reverse Holofoil,4.74,8.92,4.26,42.21
+86065,HeartGold SoulSilver,Heracross,Uncommon,43/123,Normal,7.28,7.03,4.54,50.09
+86065,HeartGold SoulSilver,Heracross,Uncommon,43/123,Reverse Holofoil,27.84,26.39,15.48,398.34
 86321,Black and White Promos,Jigglypuff - BW65,Promo,BW65,Normal,78.15,946.29,75.0,948.77
 86577,EX Holon Phantoms,Lairon,Uncommon,45/110,Normal,0.79,0.82,0.45,19.56
-86577,EX Holon Phantoms,Lairon,Uncommon,45/110,Reverse Holofoil,25.64,26.77,21.14,199.04
-86833,EX Deoxys,Lotad - 035/107,Uncommon,35/107,Normal,1.56,1.39,0.61,19.56
+86577,EX Holon Phantoms,Lairon,Uncommon,45/110,Reverse Holofoil,25.51,26.77,21.14,199.04
+86833,EX Deoxys,Lotad - 035/107,Uncommon,35/107,Normal,1.56,1.16,0.61,19.56
 86833,EX Deoxys,Lotad - 035/107,Uncommon,35/107,Reverse Holofoil,31.37,212.5,75.0,350.0
 87089,Skyridge,Magneton (19),Rare,019/144,Normal,51.14,517.58,39.99,520.07
 87089,Skyridge,Magneton (19),Rare,019/144,Reverse Holofoil,81.25,499.29,498.04,500.53
 87345,EX Delta Species,Metagross Star,Ultra Rare,113/113,Holofoil,,6149.0,4298.0,8000.0
 87601,EX Holon Phantoms,Mr. Stone's Project,Uncommon,88/110,Normal,1.18,1.0,0.1,19.56
 87601,EX Holon Phantoms,Mr. Stone's Project,Uncommon,88/110,Reverse Holofoil,20.81,19.95,7.65,128.2
-87857,EX Sandstorm,Omanyte,Common,70/100,Normal,1.39,1.36,0.49,19.56
+87857,EX Sandstorm,Omanyte,Common,70/100,Normal,1.39,1.34,0.49,19.56
 87857,EX Sandstorm,Omanyte,Common,70/100,Reverse Holofoil,17.9,22.5,15.0,94.26
 88113,Skyridge,Piloswine (24),Rare,024/144,Normal,114.66,95.0,95.0,95.0
-88113,Skyridge,Piloswine (24),Rare,024/144,Reverse Holofoil,90.92,114.99,114.99,114.99
-88369,DP Trainer Kit: Manaphy & Lucario,Prinplup,Common,6/12,Normal,0.71,0.5,0.1,19.56
-88625,EX Deoxys,Rayquaza,Rare,22/107,Normal,59.6,88.72,38.51,227.79
-88625,EX Deoxys,Rayquaza,Rare,22/107,Reverse Holofoil,1196.5,1400.02,1199.99,2799.99
+88369,DP Trainer Kit: Manaphy & Lucario,Prinplup,Common,6/12,Normal,0.71,0.4,0.1,19.56
+88625,EX Deoxys,Rayquaza,Rare,22/107,Normal,61.22,88.72,38.51,227.79
+88625,EX Deoxys,Rayquaza,Rare,22/107,Reverse Holofoil,1196.5,1399.99,1199.99,2799.99
 88881,Gym Heroes,Sabrina's Jynx,Uncommon,059/132,1st Edition,8.12,9.0,5.6,99.04
-88881,Gym Heroes,Sabrina's Jynx,Uncommon,059/132,Unlimited,3.8,3.5,1.99,992.95
-89137,EX FireRed & LeafGreen,Shellder,Common,79/112,Normal,1.08,1.07,0.37,17.19
-89137,EX FireRed & LeafGreen,Shellder,Common,79/112,Reverse Holofoil,25.05,95.12,29.47,348.06
-89393,Boundaries Crossed,Snorlax,Uncommon,109/149,Normal,9.87,9.76,4.0,300.0
+88881,Gym Heroes,Sabrina's Jynx,Uncommon,059/132,Unlimited,3.76,3.59,2.05,992.85
+89137,EX FireRed & LeafGreen,Shellder,Common,79/112,Normal,1.04,1.08,0.73,17.19
+89137,EX FireRed & LeafGreen,Shellder,Common,79/112,Reverse Holofoil,25.05,90.87,29.47,348.06
+89393,Boundaries Crossed,Snorlax,Uncommon,109/149,Normal,9.87,9.76,3.75,300.0
 89393,Boundaries Crossed,Snorlax,Uncommon,109/149,Reverse Holofoil,69.29,89.99,70.17,889.26
-89649,EX Holon Phantoms,Surskit,Common,82/110,Normal,0.49,0.4,0.2,10.71
+89649,EX Holon Phantoms,Surskit,Common,82/110,Normal,0.49,0.4,0.2,10.61
 89649,EX Holon Phantoms,Surskit,Common,82/110,Reverse Holofoil,22.02,29.64,15.0,317.68
 89905,Legendary Treasures,Thundurus,Holo Rare,50/113,Holofoil,2.94,2.19,0.93,96.95
-89905,Legendary Treasures,Thundurus,Holo Rare,50/113,Reverse Holofoil,3.34,2.73,1.56,89.99
+89905,Legendary Treasures,Thundurus,Holo Rare,50/113,Reverse Holofoil,3.34,2.21,1.56,89.99
 90161,Boundaries Crossed,Unfezant,Rare,125/149,Normal,0.6,0.61,0.31,19.56
 90161,Boundaries Crossed,Unfezant,Rare,125/149,Reverse Holofoil,1.33,1.7,1.14,19.56
 90417,EX Legend Maker,Voltorb,Common,68/92,Normal,0.47,0.46,0.12,19.56
 90417,EX Legend Maker,Voltorb,Common,68/92,Reverse Holofoil,25.44,38.64,20.0,236.98
 90673,XY Promos,Xerneas EX - XY07,Promo,XY07,Holofoil,11.2,10.17,3.99,64.78
-91185,XY - Flashfire,Weavile,Rare,52/106,Normal,0.38,0.43,0.18,29.99
-91185,XY - Flashfire,Weavile,Rare,52/106,Reverse Holofoil,0.98,0.96,0.3,19.56
+91185,XY - Flashfire,Weavile,Rare,52/106,Normal,0.38,0.41,0.18,29.99
+91185,XY - Flashfire,Weavile,Rare,52/106,Reverse Holofoil,0.97,0.98,0.3,19.56
 92209,XY - Furious Fists,Dedenne,Uncommon,34/111,Normal,0.52,0.5,0.13,19.56
-92209,XY - Furious Fists,Dedenne,Uncommon,34/111,Reverse Holofoil,2.5,1.99,0.52,24.57
+92209,XY - Furious Fists,Dedenne,Uncommon,34/111,Reverse Holofoil,2.53,1.99,0.52,24.57
 94513,XY - Phantom Forces,Spiritomb,Rare,55/119,Normal,0.42,0.45,0.2,15.23
 94513,XY - Phantom Forces,Spiritomb,Rare,55/119,Reverse Holofoil,0.84,0.86,0.45,19.56
-96049,XY - Primal Clash,Primal Groudon EX (Omega - 151 Full Art),Ultra Rare,151/160,Holofoil,231.25,239.99,149.49,2549.88
-97073,Double Crisis,Team Aqua's Great Ball,Uncommon,27/34,Normal,1.26,1.12,0.65,4.0
+96049,XY - Primal Clash,Primal Groudon EX (Omega - 151 Full Art),Ultra Rare,151/160,Holofoil,244.08,237.5,149.49,2549.88
+97073,Double Crisis,Team Aqua's Great Ball,Uncommon,27/34,Normal,1.26,1.13,0.65,4.0
 97073,Double Crisis,Team Aqua's Great Ball,Uncommon,27/34,Reverse Holofoil,5.86,6.6,3.69,51.98
-98097,XY - Roaring Skies,M Rayquaza EX (61),Ultra Rare,61/108,Holofoil,128.56,128.56,65.03,1157.86
-98353,XY Trainer Kit: Latias & Latios,Fighting Energy (#5),Common,5/30,Normal,0.25,0.28,0.18,19.62
-107057,Base Set (Shadowless),Ponyta,Common,060/102,1st Edition,33.09,26.01,12.0,249.99
-107057,Base Set (Shadowless),Ponyta,Common,060/102,Unlimited,8.85,3.85,0.75,91.76
-108593,XY Promos,Blissey - XY56,Promo,XY56,Holofoil,9.88,10.28,6.6,49.89
+98097,XY - Roaring Skies,M Rayquaza EX (61),Ultra Rare,61/108,Holofoil,128.56,128.55,64.37,1157.86
+98353,XY Trainer Kit: Latias & Latios,Fighting Energy (#5),Common,5/30,Normal,0.25,0.28,0.17,19.62
+107057,Base Set (Shadowless),Ponyta,Common,060/102,1st Edition,33.09,27.0,12.0,249.99
+107057,Base Set (Shadowless),Ponyta,Common,060/102,Unlimited,8.85,3.63,0.88,91.76
+108593,XY Promos,Blissey - XY56,Promo,XY56,Holofoil,9.88,10.28,5.82,49.89
 113713,Generations,Doduo,Common,55/83,Normal,0.28,0.28,0.1,17.65
-113713,Generations,Doduo,Common,55/83,Reverse Holofoil,1.16,1.15,0.41,4321.0
-117809,XY - Fates Collide,Carbink (49),Rare,49/124,Normal,0.7,0.71,0.38,19.56
-117809,XY - Fates Collide,Carbink (49),Rare,49/124,Reverse Holofoil,2.86,2.59,1.1,96.42
+113713,Generations,Doduo,Common,55/83,Reverse Holofoil,1.16,1.13,0.41,4321.0
+117809,XY - Fates Collide,Carbink (49),Rare,49/124,Normal,0.7,0.72,0.38,19.56
+117809,XY - Fates Collide,Carbink (49),Rare,49/124,Reverse Holofoil,2.86,2.54,1.1,96.42
 118833,XY Trainer Kit: Pikachu Libre & Suicune,Water Energy (9),Common,9/30,Normal,0.25,0.25,0.05,25.0
-121137,XY - Steam Siege,Litwick,Common,48/114,Normal,0.24,0.24,0.03,15.89
+121137,XY - Steam Siege,Litwick,Common,48/114,Normal,0.24,0.24,0.03,15.79
 121137,XY - Steam Siege,Litwick,Common,48/114,Reverse Holofoil,0.43,0.43,0.01,17.77
-121393,XY - Steam Siege,Steam Siege Prerelease Kit,,,Normal,164.3,300.0,180.0,309.98
+121393,XY - Steam Siege,Steam Siege Prerelease Kit,,,Normal,164.24,300.0,180.0,309.98
 123185,League & Championship Cards,Professor Oak's New Theory - 101/123 (League Promo),Promo,101/123,Reverse Holofoil,39.65,39.65,39.6,288.77
 123441,XY - Steam Siege,Battle Heart Tin [Pikachu EX],,,Normal,,554.95,554.95,554.95
 136753,League & Championship Cards,Darkness Energy (2011 Play! Pokemon),Promo,,Holofoil,6.8,8.09,6.55,9999.0
-138545,SM - Burning Shadows,Necrozma GX,Ultra Rare,63/147,Holofoil,2.22,2.45,0.99,96.95
+138545,SM - Burning Shadows,Necrozma GX,Ultra Rare,63/147,Holofoil,2.22,2.44,0.99,96.95
 146737,Shining Legends,Raichu GX (Secret),Secret Rare,75/73,Holofoil,45.47,47.05,34.02,333.44
-149041,SM - Crimson Invasion,Piloswine,Uncommon,20/111,Normal,0.2,0.2,0.02,11.6
+149041,SM - Crimson Invasion,Piloswine,Uncommon,20/111,Normal,0.2,0.2,0.03,11.5
 149041,SM - Crimson Invasion,Piloswine,Uncommon,20/111,Reverse Holofoil,0.4,0.4,0.14,19.56
 157745,SM - Ultra Prism,Mars,Uncommon,128/156,Reverse Holofoil,0.65,0.67,0.44,19.56
 157745,SM - Ultra Prism,Mars,Uncommon,128/156,Normal,0.33,0.34,0.13,1.96
-165681,SM - Forbidden Light,Avalugg,Rare,30/131,Normal,0.74,0.74,0.28,19.56
+165681,SM - Forbidden Light,Avalugg,Rare,30/131,Normal,0.74,0.73,0.28,19.56
 165681,SM - Forbidden Light,Avalugg,Rare,30/131,Reverse Holofoil,1.22,1.19,0.54,4.0
 168241,SM Trainer Kit: Alolan Sandslash & Alolan Ninetales,Skiddo (13),Common,10/111,Normal,0.21,0.25,0.15,19.56
-170033,SM Promos,Tornadus GX - SM134,Promo,SM134,Holofoil,3.29,3.5,2.73,9999.0
-173105,Blister Exclusives,Sharpedo - 82/149 (Cosmos Holo),Promo,082/149,Holofoil,3.32,3.34,1.45,49.47
-174129,Burger King Promos,Monferno - 56/130 [Diamond & Pearl],Promo,056/130,Reverse Holofoil,22.49,74.99,12.12,198.84
-178993,SM - Lost Thunder,Choice Helmet,Uncommon,169/214,Reverse Holofoil,0.3,0.39,0.2,19.56
-178993,SM - Lost Thunder,Choice Helmet,Uncommon,169/214,Normal,0.16,0.25,0.07,19.56
+170033,SM Promos,Tornadus GX - SM134,Promo,SM134,Holofoil,3.29,3.4,2.73,9999.0
+173105,Blister Exclusives,Sharpedo - 82/149 (Cosmos Holo),Promo,082/149,Holofoil,3.32,3.91,2.97,49.47
+174129,Burger King Promos,Monferno - 56/130 [Diamond & Pearl],Promo,056/130,Reverse Holofoil,22.49,73.19,12.08,198.84
+178993,SM - Lost Thunder,Choice Helmet,Uncommon,169/214,Reverse Holofoil,0.3,0.38,0.2,19.56
+178993,SM - Lost Thunder,Choice Helmet,Uncommon,169/214,Normal,0.16,0.25,0.06,19.56
 180529,SM Promos,Salamence GX - SM139,Promo,SM139,Holofoil,18.49,18.43,13.75,9999.0
 183857,SM - Team Up,Larvitar,Common,79/181,Normal,0.26,0.26,0.1,19.56
-183857,SM - Team Up,Larvitar,Common,79/181,Reverse Holofoil,0.65,0.66,0.34,19.56
+183857,SM - Team Up,Larvitar,Common,79/181,Reverse Holofoil,0.65,0.67,0.34,19.56
 185137,League & Championship Cards,Field Blower - 125a/145 (Pokemon League),Promo,125a/145,Reverse Holofoil,2.28,2.4,1.2,96.95
-189233,SM - Unbroken Bonds,Wigglytuff,Rare,135/214,Normal,5.48,5.67,4.84,96.95
-189233,SM - Unbroken Bonds,Wigglytuff,Rare,135/214,Reverse Holofoil,12.59,12.97,9.85,160.86
+189233,SM - Unbroken Bonds,Wigglytuff,Rare,135/214,Normal,5.47,5.67,4.45,96.95
+189233,SM - Unbroken Bonds,Wigglytuff,Rare,135/214,Reverse Holofoil,12.59,13.03,9.85,160.86
 197681,Hidden Fates,Cubone,Common,37/68,Normal,0.27,0.27,0.1,19.28
-197681,Hidden Fates,Cubone,Common,37/68,Reverse Holofoil,1.95,1.94,0.75,19.56
-201265,SM - Cosmic Eclipse,Skrelp,Common,91/236,Reverse Holofoil,0.57,0.58,0.2,11.2
-201265,SM - Cosmic Eclipse,Skrelp,Common,91/236,Normal,0.25,0.25,0.03,17.01
-208433,SWSH01: Sword & Shield Base Set,Drapion,Rare,122/202,Reverse Holofoil,0.41,0.45,0.25,8.4
+197681,Hidden Fates,Cubone,Common,37/68,Reverse Holofoil,1.98,1.95,0.97,19.56
+201265,SM - Cosmic Eclipse,Skrelp,Common,91/236,Reverse Holofoil,0.57,0.57,0.2,11.2
+201265,SM - Cosmic Eclipse,Skrelp,Common,91/236,Normal,0.22,0.25,0.03,17.01
+208433,SWSH01: Sword & Shield Base Set,Drapion,Rare,122/202,Reverse Holofoil,0.41,0.44,0.25,8.4
 208433,SWSH01: Sword & Shield Base Set,Drapion,Rare,122/202,Normal,0.24,0.25,0.07,5.4
 211505,Jumbo Cards,Regigigas - DP40,Promo,DP40,Holofoil,,99.99,55.0,999.14
-219185,Battle Academy,Great Ball - 119/149 (Mewtwo Stamped),Promo,119/149,Normal,0.18,0.24,0.01,19.56
-219441,SWSH03: Darkness Ablaze,Jigglypuff,Common,067/189,Reverse Holofoil,0.41,0.42,0.11,18.96
-219441,SWSH03: Darkness Ablaze,Jigglypuff,Common,067/189,Normal,0.25,0.25,0.02,25.24
+219185,Battle Academy,Great Ball - 119/149 (Mewtwo Stamped),Promo,119/149,Normal,0.18,0.22,0.01,19.56
+219441,SWSH03: Darkness Ablaze,Jigglypuff,Common,067/189,Reverse Holofoil,0.42,0.42,0.11,18.96
+219441,SWSH03: Darkness Ablaze,Jigglypuff,Common,067/189,Normal,0.22,0.25,0.02,25.24
 221745,SWSH04: Vivid Voltage,Vivid Voltage 3 Pack Blister [Vaporeon],,,Normal,47.29,73.25,59.89,150.0
-223025,Champion's Path,Ekans,Common,33/73,Normal,0.16,0.2,0.01,19.56
-223025,Champion's Path,Ekans,Common,33/73,Reverse Holofoil,0.25,0.28,0.09,19.56
+223025,Champion's Path,Ekans,Common,33/73,Normal,0.15,0.2,0.01,19.56
+223025,Champion's Path,Ekans,Common,33/73,Reverse Holofoil,0.21,0.27,0.1,19.56
 230961,Shining Fates,Shining Fates Mini Tin Display,,,Normal,294.49,345.0,345.0,345.0
 231473,First Partner Pack,Treecko,Promo,076/109,Normal,2.07,2.02,0.5,26.66
-232497,Shining Fates,Koffing,Common,041/072,Reverse Holofoil,0.28,0.29,0.06,25.29
-232497,Shining Fates,Koffing,Common,041/072,Normal,0.19,0.2,0.01,25.19
+232497,Shining Fates,Koffing,Common,041/072,Reverse Holofoil,0.28,0.28,0.06,25.29
+232497,Shining Fates,Koffing,Common,041/072,Normal,0.18,0.2,0.01,25.19
 237105,Miscellaneous Cards & Products,Checklane 2 Mini-Pack Blister [Dragonite],,,,,,,
-241713,SWSH06: Chilling Reign,Galarian Slowpoke,Common,054/198,Reverse Holofoil,0.36,0.4,0.05,999.0
-241713,SWSH06: Chilling Reign,Galarian Slowpoke,Common,054/198,Normal,0.2,0.21,0.02,999.0
-246833,SWSH07: Evolving Skies,Hypno,Uncommon,062/203,Normal,0.13,0.18,0.01,19.56
+241713,SWSH06: Chilling Reign,Galarian Slowpoke,Common,054/198,Reverse Holofoil,0.35,0.4,0.05,999.0
+241713,SWSH06: Chilling Reign,Galarian Slowpoke,Common,054/198,Normal,0.19,0.21,0.02,999.0
+246833,SWSH07: Evolving Skies,Hypno,Uncommon,062/203,Normal,0.12,0.18,0.01,19.56
 246833,SWSH07: Evolving Skies,Hypno,Uncommon,062/203,Reverse Holofoil,0.21,0.25,0.03,19.56
 251441,SWSH06: Chilling Reign,Code Card - Chilling Reign 3 Pack Blister [Eevee],Code Card,,Normal,,0.1,0.05,999.0
 253233,SWSH08: Fusion Strike,Inteleon VMAX,Ultra Rare,079/264,Holofoil,1.72,1.99,1.01,112.77
 263729,SWSH09: Brilliant Stars,Staryu,Common,030/172,Normal,0.21,0.23,0.01,19.56
-263729,SWSH09: Brilliant Stars,Staryu,Common,030/172,Reverse Holofoil,0.36,0.38,0.05,19.56
-265521,SWSH10: Astral Radiance,Astral Radiance Booster Pack,,,Normal,11.72,11.66,9.69,24.99
+263729,SWSH09: Brilliant Stars,Staryu,Common,030/172,Reverse Holofoil,0.37,0.38,0.05,19.56
+265521,SWSH10: Astral Radiance,Astral Radiance Booster Pack,,,Normal,11.93,11.43,9.69,24.99
 266545,SM - Team Up,Code Card - Team Up Elite Trainer Box,Code Card,,Normal,8.21,9.99,8.45,87.28
 268081,Battle Academy 2022,Bug Catcher - 226/264 (#34 Cinderace Stamped),Promo,226/164,Normal,0.19,0.2,0.06,19.56
-272433,SWSH10: Astral Radiance,Cyllene (Full Art),Ultra Rare,183/189,Holofoil,2.24,2.45,1.11,14.66
+272433,SWSH10: Astral Radiance,Cyllene (Full Art),Ultra Rare,183/189,Holofoil,2.16,2.43,1.11,14.56
 280369,XY - Evolutions,Code Card - Mega Salamence EX Premium Collection,Code Card,,Normal,5.0,57.11,5.0,109.21
-283953,SWSH11: Lost Origin,Cresselia,Holo Rare,074/196,Holofoil,0.33,0.4,0.22,7.2
-283953,SWSH11: Lost Origin,Cresselia,Holo Rare,074/196,Reverse Holofoil,0.5,0.54,0.2,11.0
+283953,SWSH11: Lost Origin,Cresselia,Holo Rare,074/196,Holofoil,0.33,0.4,0.15,7.2
+283953,SWSH11: Lost Origin,Cresselia,Holo Rare,074/196,Reverse Holofoil,0.5,0.52,0.2,11.0
 451121,Miscellaneous Cards & Products,Paldea Collection [Set of 3] (Miraidon ex),,,Normal,,270.0,239.99,300.0
 451633,SWSH12: Silver Tempest,Amoonguss,Rare,012/195,Normal,0.19,0.2,0.01,17.93
 451633,SWSH12: Silver Tempest,Amoonguss,Rare,012/195,Reverse Holofoil,0.32,0.34,0.14,19.56
-478257,SV01: Scarlet & Violet Base Set,Scarlet & Violet Build & Battle Stadium,,,Normal,87.85,97.02,90.0,157.54
-479793,World Championship Decks,Kirlia - 2008 (Jason Klaczynski),Uncommon,8/17,Normal,4.89,5.0,3.89,57.77
-480049,World Championship Decks,Gardevoir - 2010 (Michael Pramawat),Holo Rare,7/132,Normal,7.99,20.0,14.98,96.35
-480561,World Championship Decks,Eviolite - 2012 (Igor Costa),Uncommon,91/101,Normal,0.56,1.12,0.3,4.46
+478257,SV01: Scarlet & Violet Base Set,Scarlet & Violet Build & Battle Stadium,,,Normal,87.85,98.4,90.0,157.54
+479793,World Championship Decks,Kirlia - 2008 (Jason Klaczynski),Uncommon,8/17,Normal,4.89,5.64,3.89,57.77
+480049,World Championship Decks,Gardevoir - 2010 (Michael Pramawat),Holo Rare,7/132,Normal,7.99,17.5,14.98,96.35
+480561,World Championship Decks,Eviolite - 2012 (Igor Costa),Uncommon,91/101,Normal,0.56,1.0,0.3,4.46
 481841,World Championship Decks,Choice Band - 2017 (Zachary Bokhari),Uncommon,121/145,Normal,0.15,0.25,0.14,0.99
 482097,World Championship Decks,Poipole (107) - 2019 (Shintaro Ito),Common,107/214,Normal,0.75,0.83,0.64,19.56
-490289,SV01: Scarlet & Violet Base Set,Jacq - 250/198,Special Illustration Rare,250/198,Holofoil,3.33,4.48,2.5,49.99
+490289,SV01: Scarlet & Violet Base Set,Jacq - 250/198,Special Illustration Rare,250/198,Holofoil,3.27,4.47,2.5,49.99
 493105,Prize Pack Series Cards,Code Card - Play! Pokemon Prize Pack Series One,Code Card,,Normal,0.27,0.27,0.08,19.56
 497457,SV02: Paldea Evolved,Delibird,Common,046/193,Normal,0.13,0.15,0.01,20.0
 497457,SV02: Paldea Evolved,Delibird,Common,046/193,Reverse Holofoil,0.19,0.21,0.02,19.56
-512049,SV: Scarlet & Violet Promo Cards,Paldean Wooper - 041,Promo,041,Holofoil,0.9,0.9,0.33,3.34
-516145,SV: Scarlet & Violet 151,Wigglytuff ex - 040/165,Double Rare,040/165,Holofoil,1.27,1.35,0.48,80.0
+512049,SV: Scarlet & Violet Promo Cards,Paldean Wooper - 041,Promo,041,Holofoil,0.88,0.9,0.33,3.34
+516145,SV: Scarlet & Violet 151,Wigglytuff ex - 040/165,Double Rare,040/165,Holofoil,1.26,1.32,0.48,80.0
 516657,SV: Scarlet & Violet 151,Grimer,Common,088/165,Normal,0.2,0.2,0.01,20.0
-516657,SV: Scarlet & Violet 151,Grimer,Common,088/165,Reverse Holofoil,0.28,0.29,0.1,15.26
+516657,SV: Scarlet & Violet 151,Grimer,Common,088/165,Reverse Holofoil,0.29,0.29,0.1,15.26
 523825,SV04: Paradox Rift,Porygon-Z,Rare,144/182,Holofoil,0.19,0.23,0.01,40.0
-523825,SV04: Paradox Rift,Porygon-Z,Rare,144/182,Reverse Holofoil,0.31,0.31,0.09,40.0
+523825,SV04: Paradox Rift,Porygon-Z,Rare,144/182,Reverse Holofoil,0.3,0.31,0.09,40.0
 527921,Trading Card Game Classic,Ultra Ball (CLV),Classic Collection,030/034,Holofoil,0.35,0.4,0.21,19.56
-534577,SV: Paldean Fates,Pawmi - 142/091,Shiny Rare,142/091,Holofoil,6.17,6.17,4.45,29.49
-535089,SV: Paldean Fates,Glimmet,Shiny Rare,179/091,Holofoil,2.19,2.31,1.7,22.5
-542769,SV05: Temporal Forces,Iron Leaves ex - 025/162,Double Rare,025/162,Holofoil,0.78,0.99,0.45,13.0
+534577,SV: Paldean Fates,Pawmi - 142/091,Shiny Rare,142/091,Holofoil,6.12,6.17,4.47,29.49
+535089,SV: Paldean Fates,Glimmet,Shiny Rare,179/091,Holofoil,2.19,2.3,1.7,22.5
+542769,SV05: Temporal Forces,Iron Leaves ex - 025/162,Double Rare,025/162,Holofoil,0.75,0.99,0.45,13.0
 546609,SM - Cosmic Eclipse,SM - Cosmic Eclipse Sleeved Booster Pack,,,Normal,130.79,164.99,158.88,200.0
-550193,SV06: Twilight Masquerade,Festival Grounds,Uncommon,149/167,Reverse Holofoil,0.63,0.6,0.18,999.0
-550193,SV06: Twilight Masquerade,Festival Grounds,Uncommon,149/167,Normal,0.16,0.2,0.01,999.0
+550193,SV06: Twilight Masquerade,Festival Grounds,Uncommon,149/167,Reverse Holofoil,0.66,0.61,0.17,999.0
+550193,SV06: Twilight Masquerade,Festival Grounds,Uncommon,149/167,Normal,0.13,0.2,0.01,999.0
 553009,SV: Shrouded Fable,Shrouded Fable Mini Tin [Set of 5],,,,,,,
 556849,Battle Academy 2024,Nest Ball - Darkrai Deck,Uncommon,181/198,Normal,0.4,0.46,0.1,19.56
 557105,League & Championship Cards,Nest Ball - 181/198 (Europe Championships) [Staff],Uncommon,181/198,Reverse Holofoil,85.55,83.72,40.0,852.57
 557361,SV07: Stellar Crown,Stellar Crown Sleeved Booster Pack Art Bundle [Set of 4],,,Normal,43.48,44.99,42.56,49.95
 565809,SV4K: Ancient Roar,Roaring Moon ex - 054/066,Double Rare,054/066,Holofoil,0.33,0.4,0.23,1.73
-566065,SV5a: Crimson Haze,Vulpix,Common,010/066,Normal,0.28,0.22,0.02,1.68
-566321,SV6a: Night Wanderer,Dusknoir - 070/064,Art Rare,070/064,Holofoil,5.63,6.64,4.16,19.89
-566577,SV2a: Pokemon Card 151,Nidoran F (Poke Ball Pattern),Common,029/165,Holofoil,0.35,0.35,0.1,2.34
-566833,SV2a: Pokemon Card 151,Omanyte - 138/165 (Master Ball Pattern),Uncommon,138/165,Holofoil,13.39,24.01,12.99,30.0
+566065,SV5a: Crimson Haze,Vulpix,Common,010/066,Normal,0.28,0.23,0.02,1.68
+566321,SV6a: Night Wanderer,Dusknoir - 070/064,Art Rare,070/064,Holofoil,5.63,6.75,4.16,19.89
+566577,SV2a: Pokemon Card 151,Nidoran F (Poke Ball Pattern),Common,029/165,Holofoil,0.34,0.35,0.1,2.34
+566833,SV2a: Pokemon Card 151,Omanyte - 138/165 (Master Ball Pattern),Uncommon,138/165,Holofoil,13.39,23.9,12.99,30.0
 567089,SV3: Ruler of the Black Flame,Revavroom ex - 135/108,Special Art Rare,135/108,Holofoil,7.56,7.76,6.5,15.0
-567345,SV07: Stellar Crown,Bouffalant,Rare,119/142,Reverse Holofoil,0.25,0.25,0.01,60.25
-567345,SV07: Stellar Crown,Bouffalant,Rare,119/142,Holofoil,0.19,0.23,0.01,19.56
-567601,SV4a: Shiny Treasure ex,Abomasnow - 200/190,Shiny Rare,200/190,Holofoil,0.87,0.99,0.5,2.74
+567345,SV07: Stellar Crown,Bouffalant,Rare,119/142,Reverse Holofoil,0.26,0.26,0.01,60.25
+567345,SV07: Stellar Crown,Bouffalant,Rare,119/142,Holofoil,0.18,0.23,0.01,19.56
+567601,SV4a: Shiny Treasure ex,Abomasnow - 200/190,Shiny Rare,200/190,Holofoil,0.87,1.0,0.5,3.0
 567857,SV7: Stellar Miracle,Ledian - 002/102,Rare,002/102,Holofoil,0.18,0.2,0.1,1.68
-568113,SV6: Transformation Mask,Carmine - 123/101,Super Rare,123/101,Holofoil,7.19,7.47,5.5,9.94
-568369,SV5K: Wild Force,Golett,Common,035/071,Normal,0.09,0.16,0.01,0.88
+568113,SV6: Transformation Mask,Carmine - 123/101,Super Rare,123/101,Holofoil,7.19,7.39,5.5,9.94
+568369,SV5K: Wild Force,Golett,Common,035/071,Normal,0.09,0.17,0.01,0.88
 568625,S2: Rebellion Crash,Toxtricity VMAX - 037/096,Triple Rare,037/096,Holofoil,1.76,1.76,1.25,2.38
 568881,S4: Amazing Volt Tackle,Machamp,Rare,055/100,Holofoil,0.37,0.39,0.25,1.68
-569137,S6H: Silver Lance,Deerling,Common,005/070,Normal,0.25,0.24,0.09,1.41
-569393,S7D: Skyscraping Perfection,Golurk V - 070/067,Super Rare,070/067,Holofoil,37.25,42.79,42.78,85.58
-569649,S9: Star Birth,Infernape,Rare,021/100,Holofoil,0.38,0.47,0.25,5.0
+569137,S6H: Silver Lance,Deerling,Common,005/070,Normal,0.25,0.25,0.09,1.41
+569393,S7D: Skyscraping Perfection,Golurk V - 070/067,Super Rare,070/067,Holofoil,37.25,42.79,39.99,80.0
+569649,S9: Star Birth,Infernape,Rare,021/100,Holofoil,0.38,0.46,0.25,5.0
 569905,S10P: Space Juggler,Hisuian Heavy Ball,Uncommon,062/067,Normal,0.6,0.6,0.25,1.49
-570161,S12: Paradigm Trigger,Unown V - 103/098,Super Rare,103/098,Holofoil,25.83,26.0,24.1,38.07
+570161,S12: Paradigm Trigger,Unown V - 103/098,Super Rare,103/098,Holofoil,25.83,25.93,24.09,38.07
 570417,S5a: Peerless Fighters,Scolipede,Uncommon,052/070,Normal,0.15,0.24,0.01,1.99
-570673,S10a: Dark Phantasma,Abomasnow,Common,010/071,Normal,0.1,0.21,0.05,0.88
+570673,S10a: Dark Phantasma,Abomasnow,Common,010/071,Normal,0.1,0.23,0.05,0.88
 570929,S4a: Shiny Star V,Gossifleur - 014/190,None,014/190,Normal,0.16,0.2,0.07,0.99
 571185,S4a: Shiny Star V,Sandaconda - 270/190,Shiny Rare,270/190,Holofoil,0.9,1.17,0.75,4.75
-571441,S8b: VMAX Climax,Vaporeon - 189/184,Character Rare,189/184,Holofoil,13.52,15.35,13.52,25.0
-571697,S12a: VSTAR Universe,Professor's Research - 159/172,None,159/172,Holofoil,0.15,0.2,0.05,1.56
+571441,S8b: VMAX Climax,Vaporeon - 189/184,Character Rare,189/184,Holofoil,13.52,15.01,13.4,25.0
+571697,S12a: VSTAR Universe,Professor's Research - 159/172,None,159/172,Holofoil,0.15,0.2,0.05,1.07
 571953,S3a: Legendary Heartbeat,Metang,Common,048/076,Normal,0.23,0.25,0.18,0.88
-572209,SM12: Alter Genesis,Ultra Necrozma,Rare,072/095,Holofoil,1.66,1.74,1.55,2.0
+572209,SM12: Alter Genesis,Ultra Necrozma,Rare,072/095,Holofoil,1.66,1.7,1.55,2.0
 572465,SM7a: Thunderclap Spark,Dustox,Uncommon,005/060,Normal,0.75,0.9,0.72,1.5
-572721,SM12a: TAG TEAM GX: Tag All Stars,Marshadow & Machamp GX,Double Rare,067/173,Holofoil,10.44,11.47,7.5,121.01
+572721,SM12a: TAG TEAM GX: Tag All Stars,Marshadow & Machamp GX,Double Rare,067/173,Holofoil,10.38,11.45,7.5,121.01
 572977,SM8: Super-Burst Impact,Suicune GX - 098/095,Super Rare,098/095,Holofoil,30.0,28.0,28.0,28.0
 573233,SM1S: Collection Sun,Dewpider,Common,018/060,Normal,,0.99,0.99,6.0
 573489,SM3N: Darkness that Consumes Light,Espurr,Common,024/051,Normal,4.0,9.74,2.98,18.0
-573745,SM6a: Dragon Storm,Flygon,Uncommon,030/053,Normal,0.69,0.61,0.25,0.75
-574001,SM6: Forbidden Light,Spewpa - 005/094,Common,005/094,Normal,0.29,0.44,0.3,1.78
+573745,SM6a: Dragon Storm,Flygon,Uncommon,030/053,Normal,0.69,0.67,0.25,0.75
+574001,SM6: Forbidden Light,Spewpa - 005/094,Common,005/094,Normal,0.29,0.47,0.3,1.78
 574257,SM4+: GX Battle Boost,Pheromosa GX - 012/114,Double Rare,012/114,,,,,
-574513,SM11: Miracle Twin,Amoonguss,Uncommon,010/094,Normal,0.25,0.25,0.12,1.99
-574769,SM8b: GX Ultra Shiny,Aether Foundation Employee,Super Rare,151/150,Holofoil,15.99,20.0,15.99,23.0
+574513,SM11: Miracle Twin,Amoonguss,Uncommon,010/094,Normal,0.25,0.26,0.12,1.99
+574769,SM8b: GX Ultra Shiny,Aether Foundation Employee,Super Rare,151/150,Holofoil,15.99,19.99,15.99,23.0
 575025,SM11a: Remix Bout,Venusaur & Snivy GX - 001/064,Double Rare,001/064,Holofoil,10.06,10.25,10.18,15.0
 575537,"Darkness, and to Light...",Dark Forretress,Uncommon,,Normal,4.62,4.15,1.0,7.99
-575793,"Gold, Silver, to a New World...",Marill,Common,,Normal,1.29,1.0,0.4,4.99
+575793,"Gold, Silver, to a New World...",Marill,Common,,Normal,1.29,1.2,0.4,4.99
 576049,Base Expansion Pack,Raichu - 113/128,Holo Rare,113/128,,,,,
 576305,The Town on No Map,Mr. Mime,Common,043/092,Unlimited,9.0,20.0,20.0,20.0
 576305,The Town on No Map,Mr. Mime,Common,043/092,1st Edition,9.25,19.0,19.0,19.0
-576817,Leaders' Stadium,Misty's Goldeen,Common,,Normal,0.63,0.81,0.3,23.46
+576817,Leaders' Stadium,Misty's Goldeen,Common,,Normal,0.63,0.89,0.3,23.46
 577073,Expansion Pack (No Rarity),Machoke,Uncommon,,Normal,7.99,25.0,20.0,125.0
 577329,SV4a: Shiny Treasure ex,Pachirisu - 062/190 (Mirror Holofoil),None,062/190,Holofoil,1.33,1.33,0.5,2.4
-577585,Prize Pack Series Cards,Perilous Jungle - 156/162 (Cosmos Holo),Uncommon,156/162,Holofoil,0.54,0.59,0.39,19.56
+577585,Prize Pack Series Cards,Perilous Jungle - 156/162 (Cosmos Holo),Uncommon,156/162,Holofoil,0.55,0.58,0.38,19.56
 578865,SVE: Scarlet & Violet Energies,Basic Psychic Energy - 013,Common,013,Normal,0.1,0.15,0.01,19.56
-578865,SVE: Scarlet & Violet Energies,Basic Psychic Energy - 013,Common,013,Holofoil,0.23,0.25,0.01,19.56
-587825,SV-P Promotional Cards,Umbreon - 067/SV-P,Common,067/SV-P,Holofoil,207.21,242.0,183.0,2138.94
+578865,SVE: Scarlet & Violet Energies,Basic Psychic Energy - 013,Common,013,Holofoil,0.22,0.25,0.01,19.56
+587825,SV-P Promotional Cards,Umbreon - 067/SV-P,Common,067/SV-P,Holofoil,204.61,242.0,184.99,2138.94
 588593,SV: Stellar Miracle Deck Build Box,Pidgeot ex,None,009/044,Holofoil,1.25,1.26,0.75,2.0
 588849,SV: ex Start Decks,Tandemaus - 105/139,None,105/139,,,,,
-589873,SV08: Surging Sparks,Babiri Berry,Uncommon,163/191,Reverse Holofoil,0.25,0.25,0.05,19.56
+589873,SV08: Surging Sparks,Babiri Berry,Uncommon,163/191,Reverse Holofoil,0.26,0.25,0.05,19.56
 589873,SV08: Surging Sparks,Babiri Berry,Uncommon,163/191,Normal,0.12,0.15,0.01,10.05
-591921,Pokemon TCG Classic: Charizard,Clefairy,None,013/032,Holofoil,10.46,10.59,9.62,12.26
-593457,SV: Prismatic Evolutions,Prismatic Evolutions Mini Tin [Flareon],,,Normal,33.74,35.45,30.0,499.99
+591921,Pokemon TCG Classic: Charizard,Clefairy,None,013/032,Holofoil,10.46,10.58,9.59,12.26
+593457,SV: Prismatic Evolutions,Prismatic Evolutions Mini Tin [Flareon],,,Normal,33.74,35.43,30.0,499.99
 593969,SV: Ancient Koraidon ex Starter Deck & Build Set,Ancient Koraidon ex Starter Deck & Build Set,,,Normal,,49.99,49.99,49.99
 594225,sp5: V-UNION Special Card Sets,Zacian V-UNION (Top Right),,010/013,Holofoil,5.0,5.03,5.0,6.3
 594993,sD: V Starter Decks,Energy Search,None,086/127,Normal,,2.0,1.0,3.0
 595505,sA: Grass Starter Set V,Pokegear 3.0,None,015/023,Normal,,3.0,3.0,3.0
 595761,SI: Start Deck 100,Hattrem,,200/414,Normal,9.0,4.25,4.25,4.25
-596017,SI: Start Deck 100,Schoolboy,,401/414,Normal,,1.79,0.99,5.5
+596017,SI: Start Deck 100,Schoolboy,,401/414,Normal,,1.65,0.99,5.5
 596529,smN: Tag Team GX Deck Build Box,Double Colorless Energy,None,028/029,Normal,,11.99,11.99,11.99
 597297,S-P: Sword & Shield Promos,Guzma & Hala - 087/S-P,Common,087/S-P,,,,,
 597553,smB: Premium Trainer Box,Lysandre,,014/018,Holofoil,,10.0,10.0,10.0
@@ -238,12 +237,12 @@ productId,setName,productName,rarity,cardNumber,subTypeName,marketPrice,midPrice
 601905,BW7: Plasma Gale,Torterra (Team Plasma),Uncommon,003/070,1st Edition,10.95,1.99,1.99,1.99
 602161,XY-P: XY Promos,Mega Salamence Ex - 257/XY-P,Common,257/XY-P,Holofoil,46.83,47.0,47.0,47.0
 602417,SV8a: Terastal Fest ex,Kadabra (Mirror Foil),Common,058/187,Holofoil,1.11,1.1,0.84,15.0
-602673,SV8a: Terastal Fest ex,Jolteon ex - 209/187,Special Art Rare,209/187,Holofoil,34.27,44.81,28.0,199.99
+602673,SV8a: Terastal Fest ex,Jolteon ex - 209/187,Special Art Rare,209/187,Holofoil,34.24,45.34,28.0,199.99
 602929,XY10: Awakening Psychic King,Mandibuzz,Common,045/078,1st Edition,0.99,1.22,0.98,1.99
 602929,XY10: Awakening Psychic King,Mandibuzz,Common,045/078,Unlimited,,6.44,6.44,6.44
-603185,XY-By: Collection Y,Rhydon,Uncommon,032/060,Unlimited,1.89,2.05,1.0,3.0
+603185,XY-By: Collection Y,Rhydon,Uncommon,032/060,Unlimited,1.89,2.28,1.0,3.0
 603185,XY-By: Collection Y,Rhydon,Uncommon,032/060,1st Edition,3.0,1.49,0.89,3.99
-603441,XY3: Rising Fist,Aurorus,Uncommon,026/096,1st Edition,10.24,9.99,8.75,11.27
+603441,XY3: Rising Fist,Aurorus,Uncommon,026/096,1st Edition,10.24,10.5,8.75,11.27
 603697,XY5-Bg: Gaia Volcano,Rhyperior - 032/070,Rare,032/070,Unlimited Holofoil,,17.38,14.75,20.0
 603953,XY7: Bandit Ring,Metang,Common,048/081,Unlimited,,1.24,1.24,1.24
 603953,XY7: Bandit Ring,Metang,Common,048/081,1st Edition,,5.25,1.75,10.0
@@ -258,7 +257,7 @@ productId,setName,productName,rarity,cardNumber,subTypeName,marketPrice,midPrice
 606769,DP4: Moonlit Pursuit,Koffing,Common,,1st Edition,3.63,6.0,6.0,6.0
 607025,Pt1: Galactic's Conquest,Happiny,Common,069/096,Unlimited,5.0,5.0,4.99,5.0
 607025,Pt1: Galactic's Conquest,Happiny,Common,069/096,1st Edition,4.99,4.99,4.99,4.99
-608049,L1: HeartGold Collection,Spearow,Common,047/070,1st Edition,1.35,1.79,1.34,4.89
+608049,L1: HeartGold Collection,Spearow,Common,047/070,1st Edition,1.35,1.9,1.34,4.89
 608305,L1: SoulSilver Collection,Rainbow Energy,Uncommon,070/070,1st Edition,,5.95,2.99,5.99
 608561,L-P: Legends Promos,Sentret,Common,022/L-P,,,,,
 608817,L2: Revival Legends,Muk,Uncommon,023/080,Unlimited,,1.25,1.25,1.25
@@ -266,25 +265,25 @@ productId,setName,productName,rarity,cardNumber,subTypeName,marketPrice,midPrice
 609073,Giratina vs Dialga Deck Kit (Dialga),Electrode,None,005/014,Unlimited,,3.0,3.0,3.0
 609073,Giratina vs Dialga Deck Kit (Dialga),Electrode,None,005/014,1st Edition,,9.0,3.99,59.99
 609329,World Champions Pack,Scott,,090/108,,,,,
-610609,SV: Prismatic Evolutions,Black Belt's Training - 098/131 (Poke Ball Pattern),Common,098/131,Holofoil,0.2,0.3,0.05,999.0
+610609,SV: Prismatic Evolutions,Black Belt's Training - 098/131 (Poke Ball Pattern),Common,098/131,Holofoil,0.21,0.3,0.05,999.0
 611121,L2: Steelix Constructed Standard Deck,Sage's Training,None,016/019,,,,,
 611377,Holon Research Tower,Flareon (Delta Species),Holo Rare,018/086,1st Edition Holofoil,,137.5,125.0,150.0
 611633,Master Kit (Side Deck),Sableye,None,004/012,1st Edition,19.0,22.5,10.0,35.0
 611889,"Golden Sky, Silvery Ocean",Scyther,Rare,003/106,,,,,
-612401,Flight of Legends,Gengar ex,Holo Rare,048/082,Unlimited Holofoil,,998.0,998.0,998.0
+612401,Flight of Legends,Gengar ex,Holo Rare,048/082,,,,,
 612913,Flygon Constructed Starter Deck,Ninjask,None,003/019,1st Edition,3.0,5.0,3.0,6.95
 612913,Flygon Constructed Starter Deck,Ninjask,None,003/019,Unlimited,,1.75,1.75,1.75
 613169,Rocket Gang Strikes Back,Onix,Uncommon,046/084,Unlimited,2.75,4.58,4.49,4.66
-613169,Rocket Gang Strikes Back,Onix,Uncommon,046/084,1st Edition,1.88,5.75,5.0,8.99
+613169,Rocket Gang Strikes Back,Onix,Uncommon,046/084,1st Edition,1.88,7.37,5.75,8.99
 613425,PCG-P Promotional cards,Donphan - 109/PCG-P,None,109/PCG-P,Normal,25.0,18.0,18.0,18.0
 613681,Pokemon Web,Surfing Pikachu,Uncommon,025/048,,,,,
 613937,McDonald's Pokémon-e Minimum Pack,Pikachu,None,010/018,,,,,
-614449,SV09: Journey Together,Journey Together Booster Box Case,,,Normal,1191.78,1399.0,1278.0,6000.0
+614449,SV09: Journey Together,Journey Together Booster Box Case,,,Normal,1191.78,1393.49,1275.0,6000.0
 614705,SV9: Battle Partners,Collection File Set N,,,Normal,88.41,80.0,80.0,85.99
 617265,Elementary School Competition,Arceus (6th Grade),None,,,,,,
-617521,Vending Machine cards Series 3 (Green),Golduck,Uncommon,,Normal,39.45,43.99,42.99,44.99
+617521,Vending Machine cards Series 3 (Green),Golduck,Uncommon,,Normal,39.45,36.39,27.79,44.99
 628273,SV-P Promotional Cards,Toxtricity ex - 243,Common,243/SV-P,Normal,0.65,0.99,0.5,6.99
-629041,SV10: The Glory of Team Rocket,Team Rocket's Houndoom - 100/098,Art Rare,100/098,Holofoil,4.83,5.5,3.92,999.0
+629041,SV10: The Glory of Team Rocket,Team Rocket's Houndoom - 100/098,Art Rare,100/098,Holofoil,4.82,5.52,3.92,999.0
 629809,SV09: Journey Together,Code Card - Journey Together Enhanced Booster Display,Code Card,,Normal,0.16,0.2,0.15,19.56
 630321,SVM: Generations Start Decks,Professor's Research (167/175),None,167/175,Normal,,10.0,10.0,10.0
 630833,Pokemon VS,Clair's Politoed,Common,050/141,Normal,44.28,52.89,42.99,80.0
@@ -292,35 +291,35 @@ productId,setName,productName,rarity,cardNumber,subTypeName,marketPrice,midPrice
 632881,SV10: Destined Rivals,Electabuzz,Common,068/182,Normal,0.09,0.15,0.01,19.56
 635185,BW-P Promotional cards,Liepard - 066/BW-P,None,066/BW-P,Normal,30.0,9.97,4.95,14.99
 636465,SV11B: Black Bolt,Carracosta - 111/086,Art Rare,111/086,Holofoil,5.69,6.2,4.74,8.99
-636721,SV11W: White Flare,Reshiram ex - 168/086,Special Art Rare,168/086,Holofoil,170.51,165.0,149.99,299.95
+636721,SV11W: White Flare,Reshiram ex - 168/086,Special Art Rare,168/086,Holofoil,170.51,167.38,149.99,299.95
 637233,SV11B: Black Bolt,Audino - 076/086 (Poke Ball Pattern),Common,076/086,Holofoil,0.25,0.27,0.1,1.49
-642353,SV: White Flare,Druddigon (Master Ball Pattern),Uncommon,071/086,Holofoil,11.01,12.18,9.09,78.7
-642609,SV: Black Bolt,Kyurem ex - 157/086,Ultra Rare,157/086,Holofoil,1.21,1.5,0.94,80.0
+642353,SV: White Flare,Druddigon (Master Ball Pattern),Uncommon,071/086,Holofoil,11.04,12.35,9.09,78.7
+642609,SV: Black Bolt,Kyurem ex - 157/086,Ultra Rare,157/086,Holofoil,1.21,1.5,0.93,80.0
 646961,sA: Fighting Starter Set V,Poke Kid (Mirror Holofoil),None,021/024,,,,,
-647217,m1S: Mega Symphonia,Mega Latias ex - 088/063,Special Art Rare,088/063,Holofoil,19.95,31.48,19.89,60.0
+647217,m1S: Mega Symphonia,Mega Latias ex - 088/063,Special Art Rare,088/063,Holofoil,20.01,31.48,19.9,55.0
 649777,S-P: Sword & Shield Promos,Basic Metal Energy - 097/S-P,Promo,097/S-P,Holofoil,,19.99,19.99,19.99
-654385,ME01: Mega Evolution,Magneton,Common,046/132,Reverse Holofoil,0.2,0.24,0.05,999.0
-654385,ME01: Mega Evolution,Magneton,Common,046/132,Normal,0.14,0.19,0.01,999.0
-665905,M2a: High Class Pack: MEGA Dream ex,Pikachu ex - 234/193,Special Art Rare,234/193,Holofoil,127.27,150.29,110.0,378.99
+654385,ME01: Mega Evolution,Magneton,Common,046/132,Reverse Holofoil,0.19,0.24,0.05,999.0
+654385,ME01: Mega Evolution,Magneton,Common,046/132,Normal,0.16,0.19,0.01,999.0
+665905,M2a: High Class Pack: MEGA Dream ex,Pikachu ex - 234/193,Special Art Rare,234/193,Holofoil,124.85,147.33,113.99,378.99
 666161,M2a: High Class Pack: MEGA Dream ex,Cynthia's Gible (Energy Symbol Pattern),,088/193,Holofoil,1.31,1.43,0.7,4.95
 669489,MC: Start Deck 100 Battle Collection,Alolan Exeggutor ex (Mirror Holo),,537/742,Holofoil,,4.78,3.99,5.0
 669745,MC: Start Deck 100 Battle Collection,Shroomish - 026/742,,026/742,Normal,0.48,0.49,0.43,2.0
 670001,MC: Start Deck 100 Battle Collection,Eelektrik,,257/742,Normal,,1.5,1.49,2.0
-674353,M3: Nihil Zero,Spritzee,Common,034/080,Normal,0.09,0.18,0.05,2.0
-675889,ME: Ascended Heroes,Team Rocket's Exeggcute,Common,077/217,Normal,0.18,0.19,0.01,19.56
-676145,SVN: Battle Partners Deck Build Box,Iono,Promo,034/045,Normal,0.89,0.5,0.1,0.99
-676913,ME: Ascended Heroes,Team Rocket's Exeggutor (Team Rocket),Rare,078/217,Reverse Holofoil,0.32,0.34,0.12,19.56
-677425,Prize Pack Series Cards,Basic Lightning Energy - MEE 004,Common,004,Normal,0.13,0.17,0.02,19.56
-684337,ME03: Perfect Order,Mega Zygarde ex - 104/088,Ultra Rare,104/088,Holofoil,4.42,4.8,1.99,117.86
-690481,World Championship Decks,Drakloak - 2025 ( Jose Cruz Galindo-Resendiz),None,,Normal,0.78,0.78,0.4,1.0
-693553,ME04: Chaos Rising,Tauros - 096/086,Illustration Rare,096/086,Holofoil,1.69,2.5,0.5,29.99
-695089,M5: Abyss Eye,Morpeko ex - 115/081,Special Art Rare,115/081,Holofoil,24.77,47.24,31.37,95.48
-704817,ME05: Pitch Black,Skarmory,Common,060/084,Normal,0.13,0.15,0.01,10.13
-704817,ME05: Pitch Black,Skarmory,Common,060/084,Reverse Holofoil,0.14,0.21,0.01,10.15
+674353,M3: Nihil Zero,Spritzee,Common,034/080,Normal,0.09,0.19,0.05,2.0
+675889,ME: Ascended Heroes,Team Rocket's Exeggcute,Common,077/217,Normal,0.17,0.19,0.01,19.56
+676145,SVN: Battle Partners Deck Build Box,Iono,Promo,034/045,Normal,0.89,0.89,0.1,0.99
+676913,ME: Ascended Heroes,Team Rocket's Exeggutor (Team Rocket),Rare,078/217,Reverse Holofoil,0.34,0.34,0.12,19.56
+677425,Prize Pack Series Cards,Basic Lightning Energy - MEE 004,Common,004,Normal,0.12,0.17,0.02,19.56
+684337,ME03: Perfect Order,Mega Zygarde ex - 104/088,Ultra Rare,104/088,Holofoil,4.52,4.89,1.99,117.76
+690481,World Championship Decks,Drakloak - 2025 ( Jose Cruz Galindo-Resendiz),None,,Normal,0.79,0.78,0.4,1.0
+693553,ME04: Chaos Rising,Tauros - 096/086,Illustration Rare,096/086,Holofoil,1.7,2.5,1.0,29.99
+695089,M5: Abyss Eye,Morpeko ex - 115/081,Special Art Rare,115/081,Holofoil,26.2,47.19,35.99,95.48
+704817,ME05: Pitch Black,Skarmory,Common,060/084,Normal,0.12,0.15,0.01,10.13
+704817,ME05: Pitch Black,Skarmory,Common,060/084,Reverse Holofoil,0.12,0.21,0.01,10.15
 709169,M6: Storm Emeralda,Magmortar - 013/076,Uncommon,013/076,Normal,0.13,0.2,0.01,2.5
-713265,ME: Mega Evolution Promo,Articuno - 097 (30th Celebration),Promo,097,Holofoil,0.3,0.43,0.03,40000.0
-714545,HSZ: National Beginning Set,Farfetch'd,,026/034,Normal,2.0,1.5,1.0,2.0
-716849,M6a: MEGA Expansion 30th Celebration,Pikachu ex - 047/103,Double Rare,047/103,Holofoil,0.81,1.94,0.7,7.99
-729905,Deck Exclusives,Hilda - 084/086 (30th Celebration) (Reverse Holo),Uncommon,084/086,Reverse Holofoil,0.25,0.4,0.15,8.9
-730417,McDonald's Promos 2026,Chandelure,Promo,002/015,Holofoil,0.53,0.67,0.05,50.0
+713265,ME: Mega Evolution Promo,Articuno - 097 (30th Celebration),Promo,097,Holofoil,0.44,0.44,0.1,40000.0
+714545,HSZ: National Beginning Set,Farfetch'd,,026/034,,,,,
+716849,M6a: MEGA Expansion 30th Celebration,Pikachu ex - 047/103,Double Rare,047/103,Holofoil,0.82,1.94,0.8,7.99
+729905,Deck Exclusives,Hilda - 084/086 (30th Celebration) (Reverse Holo),Uncommon,084/086,Reverse Holofoil,0.27,0.38,0.15,8.9
+730417,McDonald's Promos 2026,Chandelure,Promo,002/015,Holofoil,0.56,0.66,0.05,50.0
 733489,M-P Promotional Cards,Basic Water Energy - 089/M-P (Friend Battle Together),Promo,089/M-P,,,,,
